@@ -251,6 +251,6 @@ sentences = split_sentences(text)
 sync_documents(sentences, source)
 #
 # # 用户提出问题
-# question = "手表的屏幕多大"
-# results = search_documents(question)
-# print(results)
+question = "手表的屏幕多大"
+results = search_documents(question)
+print(results)
